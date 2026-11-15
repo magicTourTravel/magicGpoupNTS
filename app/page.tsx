@@ -81,6 +81,7 @@ const panels = [
     },
     socials: [
       { label: "TG", href: "https://t.me/AN_MAGIC_NTS" },
+      { label: "WA", href: "https://chat.whatsapp.com/CuL18h1TwonEJeD0eG0B87" },
       { label: "VK", href: "https://vk.ru/an_magic_nts" },
       { label: "MX", href: "https://max.ru/join/z1uJBeJC7MbSse2sDH2OQW2xnbTPHGTSa_SHjNhkv2c" },
     ],
